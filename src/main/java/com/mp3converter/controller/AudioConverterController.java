@@ -1,4 +1,4 @@
-package com.mp3controller;
+package com.mp3converter.controller;
 
 import com.mp3converter.dto.ApiResponse;
 import com.mp3converter.dto.ConversionRequest;
